@@ -1,0 +1,5 @@
+# Image datasets and trained weights remain external to this code package.
+dataset/
+models/*.pth
+__pycache__/
+*.py[cod]
